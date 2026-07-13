@@ -1,5 +1,7 @@
 # sakip-renstra
 
+![sakip-renstra banner](assets/sakip-renstra-banner.jpg)
+
 **Menyusun Renstra OPD lima tahunan sesuai Permendagri 86/2017, terisi maksimal dari data dan penelusuran, dalam satu file Word.**
 
 ![License](https://img.shields.io/badge/License-GPLv3-blue.svg)
