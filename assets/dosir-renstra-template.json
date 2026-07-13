@@ -1,0 +1,71 @@
+{
+  "_skema": "dosir-renstra/v1.0",
+  "_catatan": "Rumah fakta Renstra OPD. Pagu selalu [ISI:] atau dari pengguna; fakta hasil penelusuran ditandai [WEB:]. Pola unggah-ulang antar-sesi seperti skill SAKIP lain. Field *_pertahun memakai kunci relatif tahun_1..tahun_5 (bukan tahun kalender) karena periode Renstra berbeda-beda antar OPD; tahun_1 = tahun pertama periode.",
+  "opd": "[ISI: nama OPD]",
+  "kabupaten": "[ISI: nama kabupaten/kota]",
+  "periode": "[ISI: mis. 2025-2030]",
+  "sumber": {
+    "rpjmd": { "periode": "[ISI:]", "tersedia": false },
+    "perbup_sotk": { "nomor": "[ISI:]", "tahun": "[ISI:]" },
+    "pengayaan": []
+  },
+  "gambaran_pelayanan": {
+    "struktur": "[ISI: dari SOTK]",
+    "capaian_lalu": [
+      { "indikator": "[ISI:]", "nilai": "[WEB: sumber, tahun] atau [ISI:]", "sumber": "" }
+    ]
+  },
+  "isu_strategis": [
+    { "isu": "[USULAN: rumusan isu]", "asal": "cabang yatim | lintas-OPD | indikator perlu perbaikan | telaahan Renstra K/L | RPJMD", "status": "[USULAN]" }
+  ],
+  "tujuan_sasaran": [
+    {
+      "tujuan": "[TERVALIDASI/impor]",
+      "sasaran": "[TERVALIDASI]",
+      "indikator": "[impor dosir-indikator]",
+      "target_pertahun": {
+        "tahun_1": "[ISI: atau impor]",
+        "tahun_2": "[ISI: atau impor]",
+        "tahun_3": "[ISI: atau impor]",
+        "tahun_4": "[ISI: atau impor]",
+        "tahun_5": "[ISI: atau impor]"
+      }
+    }
+  ],
+  "strategi_arah_kebijakan": [
+    {
+      "sasaran": "",
+      "strategi": "[USULAN]",
+      "arah_kebijakan_pertahun": {
+        "tahun_1": "[USULAN: pentahapan]",
+        "tahun_2": "[USULAN: pentahapan]",
+        "tahun_3": "[USULAN: pentahapan]",
+        "tahun_4": "[USULAN: pentahapan]",
+        "tahun_5": "[USULAN: pentahapan]"
+      }
+    }
+  ],
+  "program_pendanaan": [
+    {
+      "program": "[ISI: nomenklatur resmi]",
+      "kegiatan": "[ISI:]",
+      "indikator": "",
+      "pagu_pertahun": {
+        "tahun_1": "[ISI: pagu indikatif]",
+        "tahun_2": "[ISI: pagu indikatif]",
+        "tahun_3": "[ISI: pagu indikatif]",
+        "tahun_4": "[ISI: pagu indikatif]",
+        "tahun_5": "[ISI: pagu indikatif]"
+      }
+    }
+  ],
+  "fakta_penelusuran": [
+    { "no": 1, "fakta": "", "nilai": "", "sumber": "", "url": "", "tanggal": "", "bab": "" }
+  ],
+  "isi_terbuka": [
+    { "bab": "[ISI: bab terkait]", "kolom": "[ISI: nama field/kolom yang belum terisi]", "catatan": "" }
+  ],
+  "log_koreksi": [
+    { "tanggal": "", "bab": "", "field_berubah": "", "nilai_lama": "", "nilai_baru": "", "alasan": "" }
+  ]
+}
