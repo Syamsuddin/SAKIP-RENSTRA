@@ -1,25 +1,18 @@
 ---
 name: sakip-renstra
 description: >-
-  Menyusun Rencana Strategis (Renstra) Perangkat Daerah (OPD) periode lima tahun
-  menjadi satu dokumen docx formal berstatus draf, mengikuti sistematika resmi
-  Pasal 111 Peraturan Menteri Dalam Negeri Nomor 86 Tahun 2017 (delapan bab:
-  pendahuluan, gambaran pelayanan, permasalahan dan isu strategis, tujuan dan
-  sasaran, strategi dan arah kebijakan, rencana program dan kegiatan serta
-  pendanaan, kinerja penyelenggaraan bidang urusan, penutup). Masukan wajib RPJMD
-  dan Peraturan Bupati SOTK; masukan opsional untuk pengayaan berupa dosir-pokin.json
-  dan dosir-indikator.json (dari skill sakip-pokin dan sakip-indikator), Renstra
-  periode lalu, LKjIP, dan daftar nomenklatur program. Skill mengisi dokumen secara
-  maksimal dari tiga saluran: dokumen unggahan, penelusuran web berkutipan (LKjIP dan
-  data BPS terpublikasi, indeks resmi, nomenklatur Kemendagri, telaahan Renstra
-  Kementerian), dan penalaran berlabel usulan; yang tidak ditemukan di manapun
-  ditandai untuk diisi. WAJIB dipakai setiap kali pengguna minta: menyusun atau
-  membuat Renstra OPD; menurunkan Renstra dari RPJMD; merumuskan tujuan, sasaran,
-  strategi, arah kebijakan, program dan kegiatan lima tahunan OPD; atau menyusun
-  rancangan awal Renstra Perangkat Daerah. Pemicu: 'susun Renstra [OPD]', 'buatkan
-  rencana strategis [OPD]', 'turunkan Renstra dari RPJMD', 'buat dokumen Renstra
-  OPD'. Basis Permendagri 86/2017 dan Permendagri 90/2019. Skill ini MANDIRI dari
-  dua masukan wajib, dengan pengayaan opsional bila dosir tersedia.
+  Menyusun Renstra OPD (Rencana Strategis Perangkat Daerah) periode lima tahun jadi
+  satu dokumen docx formal berstatus draf, mengikuti sistematika delapan bab Pasal
+  111 Permendagri 86/2017. Masukan wajib RPJMD dan Perbup SOTK; opsional
+  dosir-pokin.json dan dosir-indikator.json (dari sakip-pokin/sakip-indikator),
+  Renstra lama, LKjIP, nomenklatur program. Mengisi maksimal dari tiga saluran
+  berlabel: unggahan [TERVALIDASI], penelusuran web berkutipan [WEB:], penalaran
+  [USULAN]; yang tak ditemukan ditandai [ISI:]. WAJIB dipakai saat pengguna minta:
+  menyusun/membuat Renstra OPD; menurunkan Renstra dari RPJMD; merumuskan tujuan,
+  sasaran, strategi, arah kebijakan, program, kegiatan lima tahunan OPD. Pemicu:
+  'susun Renstra [OPD]', 'buatkan rencana strategis [OPD]', 'turunkan Renstra dari
+  RPJMD'. Basis Permendagri 86/2017 dan 90/2019. Mandiri dari dua masukan wajib,
+  pengayaan opsional bila dosir tersedia.
 ---
 
 # SAKIP Renstra OPD (sakip-renstra)

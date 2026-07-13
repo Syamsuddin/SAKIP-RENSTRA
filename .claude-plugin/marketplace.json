@@ -10,7 +10,7 @@
       "name": "sakip-renstra",
       "source": "./",
       "description": "Menyusun Renstra OPD lima tahunan sesuai Pasal 111 Permendagri 86/2017, dengan disiplin anti-fabrikasi tiga saluran (unggahan, penelusuran web, penalaran).",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": {
         "name": "Syamsuddin",
         "email": "syamsuddin.ideris@gmail.com"
