@@ -82,7 +82,22 @@ Risiko yang diakui jujur: penelusuran bisa memulangkan data basi atau salah enti
 
 ## Instalasi
 
-Sama dengan skill Claude lain, sebagai plugin: manual ke `~/.claude/skills/sakip-renstra/`, atau via marketplace `/plugin marketplace add <owner>/<repo>` lalu `/plugin install sakip-renstra@<marketplace>`, atau melalui tab Plugins di claude.ai, Desktop, dan Cowork. Idealnya dipasang bersama sakip-pokin dan sakip-indikator.
+Repo ini adalah plugin sekaligus marketplace-nya sendiri (`.claude-plugin/plugin.json` dan `.claude-plugin/marketplace.json`). Di Claude Code:
+
+```shell
+/plugin marketplace add Syamsuddin/SAKIP-RENSTRA
+/plugin install sakip-renstra@sakip-renstra
+```
+
+Skill bersifat model-invoked (Claude memanggilnya otomatis sesuai pemicu di atas), atau panggil eksplisit lewat `/sakip-renstra:sakip-renstra`.
+
+Untuk uji coba lokal sebelum instalasi permanen:
+
+```shell
+claude --plugin-dir /path/ke/SAKIP-RENSTRA
+```
+
+Idealnya dipasang bersama sakip-pokin dan sakip-indikator (repo/marketplace terpisah).
 
 ---
 

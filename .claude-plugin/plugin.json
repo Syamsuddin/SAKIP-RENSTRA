@@ -1,0 +1,21 @@
+{
+  "name": "sakip-renstra",
+  "description": "Menyusun Renstra OPD lima tahunan sesuai Pasal 111 Permendagri 86/2017, terisi maksimal dari dokumen unggahan dan penelusuran web berkutipan, dengan disiplin anti-fabrikasi.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Syamsuddin",
+    "email": "syamsuddin.ideris@gmail.com"
+  },
+  "homepage": "https://github.com/Syamsuddin/SAKIP-RENSTRA",
+  "repository": "https://github.com/Syamsuddin/SAKIP-RENSTRA",
+  "license": "GPL-3.0-only",
+  "keywords": [
+    "sakip",
+    "renstra",
+    "opd",
+    "pemerintah-daerah",
+    "permendagri-86-2017",
+    "perencanaan-strategis",
+    "indonesia"
+  ]
+}
